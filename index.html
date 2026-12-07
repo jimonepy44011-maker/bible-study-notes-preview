@@ -1994,7 +1994,7 @@ html&gt;body{padding:0}&lt;/style&gt;
 })();
 &lt;/script&gt;
 &lt;div id=&quot;bible-first-visit&quot; class=&quot;viz-dotted-background&quot;&gt;
-  &lt;div class=&quot;bf-stage&quot;&gt;&lt;div class=&quot;bf-phone&quot; aria-label=&quot;底部 Bible tab：读经、扫描与录音流程&quot;&gt;&lt;div class=&quot;bf-preview&quot;&gt;Interactive prototype · Sample content&lt;/div&gt;&lt;div class=&quot;bf-screen&quot;&gt;&lt;/div&gt;&lt;nav class=&quot;bf-bottom&quot; aria-label=&quot;App 底部导航&quot;&gt;&lt;span class=&quot;bf-bottom-item&quot;&gt;&lt;i data-lucide=&quot;house&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Today&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;bf-bottom-item&quot;&gt;&lt;i data-lucide=&quot;sparkles&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Prayer&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;bf-bottom-center&quot; role=&quot;img&quot; aria-label=&quot;现有中央入口&quot;&gt;&lt;i data-lucide=&quot;book-open&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;bf-bottom-item&quot; aria-current=&quot;page&quot; data-action=&quot;home&quot;&gt;&lt;i data-lucide=&quot;book-plus&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Bible&lt;/span&gt;&lt;/button&gt;&lt;span class=&quot;bf-bottom-item&quot;&gt;&lt;i data-lucide=&quot;user-round&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Me&lt;/span&gt;&lt;/span&gt;&lt;/nav&gt;&lt;div class=&quot;bf-announcement&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;bf-demo&quot;&gt;&lt;label&gt;网络演示 &lt;select data-network aria-label=&quot;模拟网络&quot;&gt;&lt;option value=&quot;online&quot;&gt;正常网络&lt;/option&gt;&lt;option value=&quot;slow&quot;&gt;弱网&lt;/option&gt;&lt;option value=&quot;offline&quot;&gt;断网&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;&lt;button type=&quot;button&quot; data-action=&quot;simulate-failure&quot; disabled&gt;模拟处理失败&lt;/button&gt;&lt;small&gt;仅演示状态与恢复流程 · 扫描和音频使用示例素材&lt;/small&gt;&lt;/div&gt;&lt;div class=&quot;bf-stage&quot;&gt;&lt;div class=&quot;bf-phone&quot; aria-label=&quot;底部 Bible tab：读经、扫描与录音流程&quot;&gt;&lt;div class=&quot;bf-preview&quot;&gt;Interactive prototype · Sample content&lt;/div&gt;&lt;div class=&quot;bf-screen&quot;&gt;&lt;/div&gt;&lt;nav class=&quot;bf-bottom&quot; aria-label=&quot;App 底部导航&quot;&gt;&lt;span class=&quot;bf-bottom-item&quot;&gt;&lt;i data-lucide=&quot;house&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Today&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;bf-bottom-item&quot;&gt;&lt;i data-lucide=&quot;sparkles&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Prayer&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;bf-bottom-center&quot; role=&quot;img&quot; aria-label=&quot;现有中央入口&quot;&gt;&lt;i data-lucide=&quot;book-open&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;bf-bottom-item&quot; aria-current=&quot;page&quot; data-action=&quot;home&quot;&gt;&lt;i data-lucide=&quot;book-plus&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Bible&lt;/span&gt;&lt;/button&gt;&lt;span class=&quot;bf-bottom-item&quot;&gt;&lt;i data-lucide=&quot;user-round&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Me&lt;/span&gt;&lt;/span&gt;&lt;/nav&gt;&lt;div class=&quot;bf-announcement&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;style&gt;
 #bible-first-visit{color-scheme:light dark}
@@ -2112,6 +2112,19 @@ html&gt;body{padding:0}&lt;/style&gt;
 #bible-first-visit .bf-note-categories button{display:flex;align-items:center;justify-content:center;gap:7px}
 #bible-first-visit .bf-note-categories svg{width:16px;height:16px}
 @media(max-width:380px){#bible-first-visit .bf-stage{padding:14px 0}#bible-first-visit .bf-screen{padding:19px 16px 24px}#bible-first-visit .bf-action{padding:16px 10px}}
+
+#bible-first-visit .bf-demo{max-width:390px;margin:0 auto;padding:14px 8px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:light-dark(#20271d,#f0f2ea);font:12px/1.5 -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,sans-serif}
+#bible-first-visit .bf-demo label{display:flex;align-items:center;gap:8px}
+#bible-first-visit .bf-demo select,#bible-first-visit .bf-demo button{font:inherit;padding:8px 10px;min-height:36px;border-radius:9px;border:1px solid light-dark(#dde1d5,#33362f);background:light-dark(#eff1e9,#1d1f1c);color:inherit}
+#bible-first-visit .bf-demo button:disabled{opacity:.45}
+#bible-first-visit .bf-demo small{width:100%;font-size:11px;color:light-dark(#626a5b,#a9ae9f)}
+#bible-first-visit .bf-network{display:flex;align-items:flex-start;gap:9px;padding:10px 12px;margin-bottom:17px;background:var(--bf-soft);border-radius:11px;color:var(--bf-text);font-size:12px;line-height:1.5}
+#bible-first-visit .bf-network svg{width:16px;height:16px;margin-top:2px;color:var(--bf-accent)}
+#bible-first-visit .bf-progress{height:4px;background:var(--bf-line);border-radius:4px;overflow:hidden;width:100%;margin-top:9px}
+#bible-first-visit .bf-progress span{height:100%;display:block;background:var(--bf-accent)}
+#bible-first-visit .bf-task-status{padding:22px 16px;background:var(--bf-surface);border-radius:16px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;margin:22px 0 16px}
+#bible-first-visit .bf-task-status&gt;svg{width:30px;height:30px;color:var(--bf-accent)}
+#bible-first-visit .bf-task-status p{font-size:13px;color:var(--bf-muted)}
 &lt;/style&gt;
 &lt;script&gt;
 (() =&gt; {
@@ -2119,7 +2132,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   const screen = root.querySelector(&#x27;.bf-screen&#x27;);
   const phone = root.querySelector(&#x27;.bf-phone&#x27;);
   const candidate = window.openai?.widgetState?.privateContent;
-  const restored = candidate?.scenario === &#x27;new-user&#x27; ? candidate : { firstVisit: false, hasReadingHistory: true, book: &#x27;John&#x27;, chapter: 3, noteCategory: &#x27;scan&#x27;, notes: [] };
+  const restored = candidate?.scenario === &#x27;new-user&#x27; ? candidate : null;
   const esc = value =&gt; String(value).replace(/[&amp;&lt;&gt;&quot;&#x27;]/g, c =&gt; ({ &#x27;&amp;&#x27;: &#x27;&amp;amp;&#x27;, &#x27;&lt;&#x27;: &#x27;&amp;lt;&#x27;, &#x27;&gt;&#x27;: &#x27;&amp;gt;&#x27;, &#x27;&quot;&#x27;: &#x27;&amp;quot;&#x27;, &quot;&#x27;&quot;: &#x27;&amp;#39;&#x27; }[c]));
   const icon = name =&gt; &#x27;&lt;i data-lucide=&quot;&#x27; + name + &#x27;&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&#x27;;
   const pageTexts = [
@@ -2147,10 +2160,11 @@ html&gt;body{padding:0}&lt;/style&gt;
   }
   const examples = [sampleNote(&#x27;scan&#x27;, &#x27;sample-book&#x27;), sampleNote(&#x27;audio&#x27;, &#x27;sample-audio&#x27;)];
   const state = {
-    view: &#x27;home&#x27;, history: [], firstVisit: restored ? !!restored.firstVisit : true,
-    hasReadingHistory: !!restored?.hasReadingHistory,
-    notes: Array.isArray(restored?.notes) ? restored.notes.slice(0, 8).map(n =&gt; ({ ...n, preparing: false })) : [],
-    scanPages: 0, selectedPage: 0, recording: false, paused: false,
+    view: &#x27;home&#x27;, history: [], firstVisit: restored ? !!restored.firstVisit : false,
+    hasReadingHistory: restored ? !!restored.hasReadingHistory : true,
+    notes: Array.isArray(restored?.notes) ? restored.notes.slice(0, 8).map(n =&gt; ({ ...n, status: n.status || (n.preparing ? &#x27;uploading&#x27; : &#x27;ready&#x27;), progress: n.progress || 0 })) : [],
+    scanPages: restored?.scanPages || 0, selectedPage: 0, recording: !!restored?.recording, paused: !!restored?.recording,
+    network: [&#x27;online&#x27;, &#x27;slow&#x27;, &#x27;offline&#x27;].includes(restored?.network) ? restored.network : &#x27;online&#x27;, pendingSource: false,
     active: null, resultTab: &#x27;summary&#x27;, testament: &#x27;old&#x27;,
     book: restored?.book || &#x27;John&#x27;, chapter: restored?.chapter || 3,
     selectedBook: &#x27;Genesis&#x27;
@@ -2170,8 +2184,8 @@ html&gt;body{padding:0}&lt;/style&gt;
   function persist(action) {
     if (!window.openai?.setWidgetState) return;
     const snapshot = {
-      modelContent: { selectedDesign: &#x27;Bible tab 常驻目录入口与分类笔记&#x27;, hasReadingHistory: state.hasReadingHistory, noteCategory: state.noteCategory, lastAction: action, savedNotes: state.notes.length },
-      privateContent: { scenario: &#x27;new-user&#x27;, firstVisit: state.firstVisit, hasReadingHistory: state.hasReadingHistory, book: state.book, chapter: state.chapter, noteCategory: state.noteCategory, notes: state.notes.slice(0, 8) }
+      modelContent: { selectedDesign: &#x27;Bible tab 常驻目录入口与分类笔记&#x27;, hasReadingHistory: state.hasReadingHistory, noteCategory: state.noteCategory, lastAction: action, savedNotes: state.notes.length, network: state.network, pendingNotes: state.notes.filter(n =&gt; n.status !== &#x27;ready&#x27;).length },
+      privateContent: { scenario: &#x27;new-user&#x27;, firstVisit: state.firstVisit, hasReadingHistory: state.hasReadingHistory, book: state.book, chapter: state.chapter, noteCategory: state.noteCategory, network: state.network, scanPages: state.scanPages, recording: state.recording, notes: state.notes.slice(0, 8) }
     };
     while (new TextEncoder().encode(JSON.stringify(snapshot)).length &gt; 15000 &amp;&amp; snapshot.privateContent.notes.length) snapshot.privateContent.notes.pop();
     window.openai.setWidgetState(snapshot).catch(() =&gt; {});
@@ -2185,7 +2199,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   function noteRows(limit = 10) {
     const list = categoryNotes().slice(0, limit);
     if (!list.length) return &#x27;&lt;div class=&quot;bf-empty&quot;&gt;&lt;h3&gt;&#x27; + (state.noteCategory === &#x27;scan&#x27; ? &#x27;Keep the pages that matter&#x27; : &#x27;Keep what you hear&#x27;) + &#x27;&lt;/h3&gt;&lt;p&gt;&#x27; + (state.noteCategory === &#x27;scan&#x27; ? &#x27;Your scanned book pages and notes&lt;br&gt;will appear here.&#x27; : &#x27;Your recorded and imported audio notes&lt;br&gt;will appear here.&#x27;) + &#x27;&lt;/p&gt;&#x27; + link(&#x27;example&#x27;, &#x27;View a sample note&#x27;, &#x27;arrow-up-right&#x27;) + &#x27;&lt;/div&gt;&#x27;;
-    return list.map(n =&gt; &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-note&quot; data-action=&quot;open-note&quot; data-note=&quot;&#x27; + esc(n.id) + &#x27;&quot;&gt;&lt;span class=&quot;bf-mark&quot;&gt;&#x27; + icon(n.type === &#x27;scan&#x27; ? &#x27;scan-text&#x27; : &#x27;mic&#x27;) + &#x27;&lt;/span&gt;&lt;span class=&quot;bf-note-copy&quot;&gt;&lt;strong&gt;&#x27; + esc(n.title) + &#x27;&lt;/strong&gt;&lt;span&gt;&#x27; + (n.preparing ? &#x27;Preparing note…&#x27; : (n.type === &#x27;scan&#x27; ? &#x27;Book scan · &#x27; + n.pages + &#x27; pages&#x27; : &#x27;Audio · &#x27; + n.duration) + (n.example ? &#x27; · Example&#x27; : &#x27; · Saved&#x27;)) + &#x27;&lt;/span&gt;&lt;/span&gt;&#x27; + icon(&#x27;chevron-right&#x27;) + &#x27;&lt;/button&gt;&#x27;).join(&#x27;&#x27;);
+    return list.map(n =&gt; &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-note&quot; data-action=&quot;open-note&quot; data-note=&quot;&#x27; + esc(n.id) + &#x27;&quot;&gt;&lt;span class=&quot;bf-mark&quot;&gt;&#x27; + icon(n.type === &#x27;scan&#x27; ? &#x27;scan-text&#x27; : &#x27;audio-lines&#x27;) + &#x27;&lt;/span&gt;&lt;span class=&quot;bf-note-copy&quot;&gt;&lt;strong&gt;&#x27; + esc(n.title) + &#x27;&lt;/strong&gt;&lt;span&gt;&#x27; + esc(n.example ? (n.type === &#x27;scan&#x27; ? &#x27;Book scan · &#x27; + n.pages + &#x27; pages&#x27; : &#x27;Audio · &#x27; + n.duration) + &#x27; · Example&#x27; : taskLabel(n)) + &#x27;&lt;/span&gt;&#x27; + (!n.example &amp;&amp; n.status === &#x27;uploading&#x27; ? progressBar(n) : &#x27;&#x27;) + &#x27;&lt;/span&gt;&#x27; + icon(n.status === &#x27;failed&#x27; ? &#x27;circle-alert&#x27; : &#x27;chevron-right&#x27;) + &#x27;&lt;/button&gt;&#x27;).join(&#x27;&#x27;);
   }
   function readingCard() {
     return &#x27;&lt;section class=&quot;bf-reading-card&quot; aria-label=&quot;Read the Bible&quot;&gt;&#x27; + (state.hasReadingHistory ? &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-continue-row&quot; data-action=&quot;continue&quot;&gt;&lt;span&gt;&lt;span class=&quot;bf-eyebrow&quot;&gt;CONTINUE READING&lt;/span&gt;&lt;strong&gt;&#x27; + esc(state.book) + &#x27; &#x27; + state.chapter + &#x27;&lt;/strong&gt;&lt;/span&gt;&lt;span class=&quot;bf-continue-arrow&quot;&gt;&#x27; + icon(&#x27;arrow-right&#x27;) + &#x27;&lt;/span&gt;&lt;/button&gt;&#x27; : &#x27;&#x27;) + &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-directory-row&quot; data-action=&quot;bible&quot;&gt;&#x27; + icon(&#x27;book-open&#x27;) + &#x27;&lt;span&gt;&lt;strong&gt;Books &amp; chapters&lt;/strong&gt;&lt;small&gt;Choose a book, then a chapter&lt;/small&gt;&lt;/span&gt;&#x27; + icon(&#x27;chevron-right&#x27;) + &#x27;&lt;/button&gt;&lt;/section&gt;&#x27;;
@@ -2198,10 +2212,10 @@ html&gt;body{padding:0}&lt;/style&gt;
     return &#x27;&lt;div class=&quot;bf-thumbs&quot;&gt;&#x27; + Array.from({ length: n }, (_, i) =&gt; &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-thumb&quot; data-action=&quot;&#x27; + action + &#x27;&quot; data-page=&quot;&#x27; + i + &#x27;&quot; aria-pressed=&quot;&#x27; + (state.selectedPage === i) + &#x27;&quot;&gt;&#x27; + icon(&#x27;file-text&#x27;) + &#x27;&lt;span&gt;Page &#x27; + (i + 1) + &#x27;&lt;/span&gt;&lt;/button&gt;&#x27;).join(&#x27;&#x27;) + &#x27;&lt;/div&gt;&#x27;;
   }
   function capture() {
-    return back() + &#x27;&lt;div class=&quot;bf-section-head&quot;&gt;&lt;h1&gt;Scan pages&lt;/h1&gt;&lt;button type=&quot;button&quot; class=&quot;bf-done&quot; data-action=&quot;done-scan&quot;&#x27; + (!state.scanPages ? &#x27; disabled&#x27; : &#x27;&#x27;) + &#x27;&gt;Done&#x27; + (state.scanPages ? &#x27; (&#x27; + state.scanPages + &#x27;)&#x27; : &#x27;&#x27;) + &#x27;&lt;/button&gt;&lt;/div&gt;&lt;p class=&quot;bf-description&quot;&gt;Capture up to 5 pages, then tap Done.&lt;/p&gt;&lt;div class=&quot;bf-capture bf-scanner&quot;&gt;&#x27; + (state.scanPages ? &#x27;&lt;div class=&quot;bf-page&quot;&gt;&lt;strong&gt;A practice of trust&lt;/strong&gt;&#x27; + esc(pageTexts[state.selectedPage % pageTexts.length]) + &#x27;&lt;/div&gt;&#x27; : icon(&#x27;scan-text&#x27;) + &#x27;&lt;span class=&quot;bf-muted&quot;&gt;Position a book page inside the frame.&lt;/span&gt;&#x27;) + &#x27;&lt;/div&gt;&#x27; + thumbs(state.scanPages, &#x27;select-page&#x27;) + &#x27;&lt;div class=&quot;bf-section-head&quot;&gt;&lt;span class=&quot;bf-muted&quot;&gt;&#x27; + state.scanPages + &#x27; / 5 pages&lt;/span&gt;&#x27; + (state.scanPages ? link(&#x27;remove-page&#x27;, &#x27;Remove selected&#x27;, &#x27;trash-2&#x27;) : &#x27;&#x27;) + &#x27;&lt;/div&gt;&lt;div class=&quot;bf-camera-controls&quot;&gt;&#x27; + link(&#x27;photos&#x27;, &#x27;Photos&#x27;, &#x27;image&#x27;) + &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-shutter&quot; data-action=&quot;capture&quot; aria-label=&quot;Capture a page&quot;&#x27; + (state.scanPages &gt;= 5 ? &#x27; disabled&#x27; : &#x27;&#x27;) + &#x27;&gt;&#x27; + icon(&#x27;camera&#x27;) + &#x27;&lt;/button&gt;&lt;span aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/div&gt;&#x27;;
+    return back() + &#x27;&lt;div class=&quot;bf-section-head&quot;&gt;&lt;h1&gt;Scan pages&lt;/h1&gt;&lt;button type=&quot;button&quot; class=&quot;bf-done&quot; data-action=&quot;done-scan&quot;&#x27; + (!state.scanPages ? &#x27; disabled&#x27; : &#x27;&#x27;) + &#x27;&gt;Done&#x27; + (state.scanPages ? &#x27; (&#x27; + state.scanPages + &#x27;)&#x27; : &#x27;&#x27;) + &#x27;&lt;/button&gt;&lt;/div&gt;&lt;p class=&quot;bf-description&quot;&gt;Capture up to 5 pages, then tap Done. Pages stay on this device until uploaded.&lt;/p&gt;&lt;div class=&quot;bf-capture bf-scanner&quot;&gt;&#x27; + (state.scanPages ? &#x27;&lt;div class=&quot;bf-page&quot;&gt;&lt;strong&gt;A practice of trust&lt;/strong&gt;&#x27; + esc(pageTexts[state.selectedPage % pageTexts.length]) + &#x27;&lt;/div&gt;&#x27; : icon(&#x27;scan-text&#x27;) + &#x27;&lt;span class=&quot;bf-muted&quot;&gt;Position a book page inside the frame.&lt;/span&gt;&#x27;) + &#x27;&lt;/div&gt;&#x27; + thumbs(state.scanPages, &#x27;select-page&#x27;) + &#x27;&lt;div class=&quot;bf-section-head&quot;&gt;&lt;span class=&quot;bf-muted&quot;&gt;&#x27; + state.scanPages + &#x27; / 5 pages&lt;/span&gt;&#x27; + (state.scanPages ? link(&#x27;remove-page&#x27;, &#x27;Remove selected&#x27;, &#x27;trash-2&#x27;) : &#x27;&#x27;) + &#x27;&lt;/div&gt;&lt;div class=&quot;bf-camera-controls&quot;&gt;&#x27; + link(&#x27;photos&#x27;, &#x27;Photos&#x27;, &#x27;image&#x27;) + &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-shutter&quot; data-action=&quot;capture&quot; aria-label=&quot;Capture a page&quot;&#x27; + (state.scanPages &gt;= 5 ? &#x27; disabled&#x27; : &#x27;&#x27;) + &#x27;&gt;&#x27; + icon(&#x27;camera&#x27;) + &#x27;&lt;/button&gt;&lt;span aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/div&gt;&#x27;;
   }
   function audio() {
-    return back() + &#x27;&lt;h1&gt;Audio note&lt;/h1&gt;&lt;p class=&quot;bf-description&quot;&gt;&#x27; + (state.recording ? &#x27;Finish when you are ready.&#x27; : &#x27;Record here, or import an audio file.&#x27;) + &#x27;&lt;/p&gt;&lt;div class=&quot;bf-capture bf-recorder&quot;&gt;&#x27; + icon(&#x27;mic&#x27;) + &#x27;&lt;div class=&quot;bf-time&quot;&gt;&#x27; + (state.recording ? &#x27;00:38&#x27; : &#x27;00:00&#x27;) + &#x27;&lt;/div&gt;&lt;span class=&quot;bf-status&quot;&gt;&#x27; + (state.recording ? state.paused ? &#x27;Paused&#x27; : &#x27;Recording · Demo&#x27; : &#x27;Ready to record&#x27;) + &#x27;&lt;/span&gt;&lt;/div&gt;&#x27; + (state.recording ? btn(&#x27;pause&#x27;, state.paused ? &#x27;Resume&#x27; : &#x27;Pause&#x27;, state.paused ? &#x27;play&#x27; : &#x27;pause&#x27;, true) + btn(&#x27;finish-recording&#x27;, &#x27;Finish&#x27;, &#x27;square&#x27;) : btn(&#x27;record&#x27;, &#x27;Start recording&#x27;, &#x27;mic&#x27;) + &#x27;&lt;div class=&quot;bf-centered&quot;&gt;&#x27; + link(&#x27;import&#x27;, &#x27;Import audio&#x27;, &#x27;upload&#x27;) + &#x27;&lt;/div&gt;&#x27;) + &#x27;&lt;p class=&quot;bf-caption&quot;&gt;Recording controls use sample content.&lt;/p&gt;&#x27;;
+    return back() + &#x27;&lt;h1&gt;Audio note&lt;/h1&gt;&lt;p class=&quot;bf-description&quot;&gt;&#x27; + (state.recording ? &#x27;Finish when you are ready.&#x27; : &#x27;Record here, or import an audio file.&#x27;) + &#x27;&lt;/p&gt;&lt;div class=&quot;bf-capture bf-recorder&quot;&gt;&#x27; + icon(&#x27;mic&#x27;) + &#x27;&lt;div class=&quot;bf-time&quot;&gt;&#x27; + (state.recording ? &#x27;00:38&#x27; : &#x27;00:00&#x27;) + &#x27;&lt;/div&gt;&lt;span class=&quot;bf-status&quot;&gt;&#x27; + (state.recording ? state.paused ? &#x27;Paused&#x27; : &#x27;Recording · Demo&#x27; : &#x27;Ready to record&#x27;) + &#x27;&lt;/span&gt;&lt;/div&gt;&#x27; + (state.recording ? btn(&#x27;pause&#x27;, state.paused ? &#x27;Resume&#x27; : &#x27;Pause&#x27;, state.paused ? &#x27;play&#x27; : &#x27;pause&#x27;, true) + btn(&#x27;finish-recording&#x27;, &#x27;Finish&#x27;, &#x27;square&#x27;) : btn(&#x27;record&#x27;, &#x27;Start recording&#x27;, &#x27;mic&#x27;) + &#x27;&lt;div class=&quot;bf-centered&quot;&gt;&#x27; + link(&#x27;import&#x27;, &#x27;Import audio&#x27;, &#x27;upload&#x27;) + &#x27;&lt;/div&gt;&#x27;) + &#x27;&lt;p class=&quot;bf-caption&quot;&gt;Saved on this device as you record · Sample audio.&lt;/p&gt;&#x27;;
   }
   function source(n) {
     if (n.type === &#x27;scan&#x27;) return (n.pages &gt; 1 ? thumbs(n.pages, &#x27;source-page&#x27;) : &#x27;&#x27;) + &#x27;&lt;div class=&quot;bf-page&quot;&gt;&lt;strong&gt;Original page &#x27; + (state.selectedPage + 1) + &#x27; · Sample&lt;/strong&gt;&#x27; + esc(pageTexts[state.selectedPage % pageTexts.length]) + &#x27;&lt;/div&gt;&lt;section class=&quot;bf-result-block&quot;&gt;&lt;h3&gt;Extracted text&lt;/h3&gt;&lt;div class=&quot;bf-source-text&quot;&gt;&#x27; + esc(n.raw) + &#x27;&lt;/div&gt;&lt;/section&gt;&#x27;;
@@ -2211,8 +2225,30 @@ html&gt;body{padding:0}&lt;/style&gt;
     const n = state.active;
     return back() + &#x27;&lt;p class=&quot;bf-eyebrow&quot;&gt;&#x27; + (n.example ? &#x27;SAMPLE NOTE&#x27; : (n.type === &#x27;scan&#x27; ? &#x27;BOOK NOTE&#x27; : &#x27;AUDIO NOTE&#x27;) + &#x27; · SAVED&#x27;) + &#x27;&lt;/p&gt;&lt;h1 class=&quot;bf-result-title&quot;&gt;&#x27; + esc(n.title) + &#x27;&lt;/h1&gt;&lt;p class=&quot;bf-muted&quot;&gt;&#x27; + (n.type === &#x27;scan&#x27; ? n.pages + &#x27; pages&#x27; : n.duration) + &#x27;&lt;/p&gt;&lt;div class=&quot;bf-tabs&quot; aria-label=&quot;Note view&quot;&gt;&lt;button type=&quot;button&quot; data-action=&quot;summary&quot; aria-pressed=&quot;&#x27; + (state.resultTab === &#x27;summary&#x27;) + &#x27;&quot;&gt;Summary&lt;/button&gt;&lt;button type=&quot;button&quot; data-action=&quot;source&quot; aria-pressed=&quot;&#x27; + (state.resultTab === &#x27;source&#x27;) + &#x27;&quot;&gt;&#x27; + (n.type === &#x27;scan&#x27; ? &#x27;Original&#x27; : &#x27;Transcript&#x27;) + &#x27;&lt;/button&gt;&lt;/div&gt;&#x27; + (state.resultTab === &#x27;summary&#x27; ? &#x27;&lt;section class=&quot;bf-result-block&quot;&gt;&lt;h3&gt;Overview&lt;/h3&gt;&lt;p&gt;&#x27; + esc(n.summary) + &#x27;&lt;/p&gt;&lt;/section&gt;&lt;section class=&quot;bf-result-block&quot;&gt;&lt;h3&gt;Key points&lt;/h3&gt;&lt;ul&gt;&#x27; + n.points.map(p =&gt; &#x27;&lt;li&gt;&#x27; + esc(p) + &#x27;&lt;/li&gt;&#x27;).join(&#x27;&#x27;) + &#x27;&lt;/ul&gt;&lt;/section&gt;&#x27; + (n.reference ? &#x27;&lt;section class=&quot;bf-verse&quot;&gt;&lt;p class=&quot;bf-eyebrow&quot;&gt;MENTIONED IN THE SOURCE&lt;/p&gt;&#x27; + link(&#x27;reference&#x27;, esc(n.reference), &#x27;arrow-up-right&#x27;) + &#x27;&lt;/section&gt;&#x27; : &#x27;&#x27;) + &#x27;&lt;p class=&quot;bf-muted&quot;&gt;Check the original for full context.&lt;/p&gt;&#x27; : source(n));
   }
+  function taskLabel(n) {
+    if (n.status === &#x27;failed&#x27;) return &quot;Couldn&#x27;t finish · Tap to retry&quot;;
+    if (n.status === &#x27;waiting&#x27;) return &#x27;Waiting for connection · Saved on this device&#x27;;
+    if (n.status === &#x27;uploading&#x27;) return &#x27;Uploading · &#x27; + Math.floor(n.progress || 0) + &#x27;%&#x27;;
+    if (n.status === &#x27;processing&#x27;) return state.network === &#x27;offline&#x27; ? &#x27;Uploaded · Check when online&#x27; : &#x27;Preparing your note…&#x27;;
+    return (n.type === &#x27;scan&#x27; ? &#x27;Book scan · &#x27; + n.pages + &#x27; pages&#x27; : &#x27;Audio · &#x27; + n.duration) + &#x27; · Available offline&#x27;;
+  }
+  function progressBar(n) {
+    return &#x27;&lt;div class=&quot;bf-progress&quot; role=&quot;progressbar&quot; aria-label=&quot;Upload progress&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot; aria-valuenow=&quot;&#x27; + Math.floor(n.progress || 0) + &#x27;&quot;&gt;&lt;span style=&quot;width:&#x27; + (n.progress || 0) + &#x27;%&quot;&gt;&lt;/span&gt;&lt;/div&gt;&#x27;;
+  }
+  function networkNotice() {
+    if (state.network === &#x27;online&#x27;) return &#x27;&#x27;;
+    const offline = state.network === &#x27;offline&#x27;;
+    return &#x27;&lt;div class=&quot;bf-network&quot; role=&quot;status&quot;&gt;&#x27; + icon(offline ? &#x27;wifi-off&#x27; : &#x27;signal-low&#x27;) + &#x27;&lt;span&gt;&#x27; + (offline ? &quot;You&#x27;re offline. Scans and recordings stay on this device.&quot; : &#x27;Slow connection. Uploads will continue in the background.&#x27;) + &#x27;&lt;/span&gt;&lt;/div&gt;&#x27;;
+  }
   function preparing() {
-    return back() + &#x27;&lt;h1&gt;Preparing your note&lt;/h1&gt;&lt;p class=&quot;bf-description&quot;&gt;Your content has been saved.&lt;/p&gt;&lt;div class=&quot;bf-capture&quot;&gt;&#x27; + icon(&#x27;notebook-pen&#x27;) + &#x27;&lt;h3&gt;Organizing the key ideas…&lt;/h3&gt;&lt;span class=&quot;bf-muted&quot;&gt;Your note will appear on the Bible page.&lt;br&gt;You can leave this screen.&lt;/span&gt;&lt;/div&gt;&#x27;;
+    const n = state.active;
+    if (!n) return home();
+    const waiting = n.status === &#x27;waiting&#x27;;
+    const failed = n.status === &#x27;failed&#x27;;
+    const uploading = n.status === &#x27;uploading&#x27;;
+    const heading = failed ? &quot;Couldn&#x27;t finish&quot; : waiting ? &#x27;Waiting for connection&#x27; : uploading ? &#x27;Uploading your content&#x27; : &#x27;Preparing your note&#x27;;
+    const message = failed ? &#x27;Your original is safe. Retry without capturing it again.&#x27; : waiting ? &#x27;Your content is saved on this device. Uploading will resume automatically when you reconnect.&#x27; : uploading ? &#x27;Your original is saved on this device. You can leave this screen.&#x27; : state.network === &#x27;offline&#x27; ? &#x27;Your content was uploaded. Processing continues; reconnect to receive your note.&#x27; : &#x27;Your content is uploaded. You can leave while we organize the key ideas.&#x27;;
+    return back() + &#x27;&lt;h1 class=&quot;bf-result-title&quot;&gt;&#x27; + esc(n.title) + &#x27;&lt;/h1&gt;&lt;p class=&quot;bf-muted&quot;&gt;&#x27; + (n.type === &#x27;scan&#x27; ? n.pages + &#x27; pages&#x27; : n.duration) + &#x27; · Saved on this device&lt;/p&gt;&lt;div class=&quot;bf-task-status&quot; role=&quot;status&quot;&gt;&#x27; + icon(failed ? &#x27;circle-alert&#x27; : waiting ? &#x27;wifi-off&#x27; : uploading ? &#x27;cloud-upload&#x27; : &#x27;notebook-pen&#x27;) + &#x27;&lt;h3&gt;&#x27; + heading + &#x27;&lt;/h3&gt;&lt;p&gt;&#x27; + message + &#x27;&lt;/p&gt;&#x27; + ((uploading || waiting) &amp;&amp; n.progress &gt; 0 ? progressBar(n) + &#x27;&lt;span class=&quot;bf-muted&quot;&gt;&#x27; + Math.floor(n.progress) + &#x27;% uploaded · Progress kept&lt;/span&gt;&#x27; : &#x27;&#x27;) + (failed ? btn(&#x27;retry&#x27;, &#x27;Retry&#x27;, &#x27;rotate-cw&#x27;, false, state.network === &#x27;offline&#x27;) + (state.network === &#x27;offline&#x27; ? &#x27;&lt;span class=&quot;bf-muted&quot;&gt;Reconnect to retry.&lt;/span&gt;&#x27; : &#x27;&#x27;) : &#x27;&#x27;) + &#x27;&lt;/div&gt;&#x27; + btn(&#x27;home&#x27;, &#x27;Back to your notes&#x27;, &#x27;arrow-left&#x27;, true) + &#x27;&lt;div class=&quot;bf-centered&quot;&gt;&#x27; + link(&#x27;pending-source&#x27;, state.pendingSource ? &#x27;Hide original&#x27; : n.type === &#x27;scan&#x27; ? &#x27;View saved pages&#x27; : &#x27;View saved recording&#x27;, &#x27;hard-drive&#x27;) + &#x27;&lt;/div&gt;&#x27; + (state.pendingSource ? n.type === &#x27;scan&#x27; ? thumbs(n.pages, &#x27;source-page&#x27;) + &#x27;&lt;div class=&quot;bf-page&quot;&gt;&lt;strong&gt;Saved page &#x27; + (state.selectedPage + 1) + &#x27; · Sample&lt;/strong&gt;&#x27; + esc(pageTexts[state.selectedPage % pageTexts.length]) + &#x27;&lt;/div&gt;&#x27; : &#x27;&lt;div class=&quot;bf-task-status&quot;&gt;&#x27; + icon(&#x27;audio-lines&#x27;) + &#x27;&lt;h3&gt;Recording saved · &#x27; + n.duration + &#x27;&lt;/h3&gt;&lt;p&gt;Your audio stays on this device. The transcript will appear when your note is ready.&lt;/p&gt;&lt;/div&gt;&#x27; : &#x27;&#x27;);
   }
   const bookCounts = { Genesis: 50, Exodus: 40, Leviticus: 27, Numbers: 36, Deuteronomy: 34, Joshua: 24, Psalms: 150, Proverbs: 31, Matthew: 28, Mark: 16, Luke: 24, John: 21 };
   function bible() {
@@ -2235,7 +2271,11 @@ html&gt;body{padding:0}&lt;/style&gt;
   }
   function render() {
     const views = { home, scan: capture, audio, result, processing: preparing, bible, chapters, reading, library: () =&gt; back() + &#x27;&lt;h1&gt;Your notes&lt;/h1&gt;&#x27; + categorySwitch() + noteRows() };
-    screen.innerHTML = (views[state.view] || home)();
+    screen.innerHTML = networkNotice() + (views[state.view] || home)();
+    const control = root.querySelector(&#x27;[data-network]&#x27;);
+    if (control) control.value = state.network;
+    const fail = root.querySelector(&#x27;[data-action=simulate-failure]&#x27;);
+    if (fail) fail.disabled = !state.notes.some(n =&gt; [&#x27;uploading&#x27;, &#x27;processing&#x27;].includes(n.status));
     root.querySelector(&#x27;.bf-bottom&#x27;).hidden = state.view !== &#x27;home&#x27;;
     if (globalThis.lucide) lucide.createIcons({ attrs: { width: 19, height: 19 } });
   }
@@ -2255,22 +2295,50 @@ html&gt;body{padding:0}&lt;/style&gt;
     state.active = note;
     state.resultTab = &#x27;summary&#x27;;
     state.selectedPage = 0;
-    state.history = [&#x27;home&#x27;];
-    state.view = &#x27;processing&#x27;;
+    note.progress = 0;
+    note.status = state.network === &#x27;offline&#x27; ? &#x27;waiting&#x27; : &#x27;uploading&#x27;;
+    note.preparing = true;
+    state.pendingSource = false;
+    state.history = [];
+    state.view = &#x27;home&#x27;;
     render();
-    setTimeout(() =&gt; {
-      note.preparing = false;
-      const saved = state.notes.find(item =&gt; item.id === note.id);
-      if (saved) saved.preparing = false;
-      if (state.active?.id === note.id) {
-        state.active = saved || note;
-        if (state.view === &#x27;processing&#x27;) state.view = &#x27;result&#x27;;
-      }
-      render();
-      persist(&#x27;note-ready&#x27;);
-      root.querySelector(&#x27;.bf-announcement&#x27;).textContent = &#x27;Your note is ready and saved.&#x27;;
-    }, 650);
+    persist(&#x27;content-saved&#x27;);
+    root.querySelector(&#x27;.bf-announcement&#x27;).textContent = &#x27;Saved on this device. &#x27; + taskLabel(note);
   }
+  function setNetwork(value) {
+    state.network = value;
+    state.notes.forEach(n =&gt; {
+      if (n.status === &#x27;uploading&#x27; &amp;&amp; value === &#x27;offline&#x27;) n.status = &#x27;waiting&#x27;;
+      else if (n.status === &#x27;waiting&#x27; &amp;&amp; value !== &#x27;offline&#x27;) n.status = &#x27;uploading&#x27;;
+    });
+    advanceTasks(false);
+    render();
+    persist(&#x27;network-&#x27; + value);
+  }
+  function advanceTasks(increment = true) {
+    let changed = false;
+    state.notes.forEach(n =&gt; {
+      if (n.status === &#x27;uploading&#x27; &amp;&amp; state.network !== &#x27;offline&#x27; &amp;&amp; increment) {
+        n.progress = Math.min(100, (n.progress || 0) + (state.network === &#x27;slow&#x27; ? 3 : 16));
+        if (n.progress === 100) { n.status = &#x27;processing&#x27;; n.readyAt = Date.now() + 4500; }
+        changed = true;
+      }
+      if (n.status === &#x27;processing&#x27; &amp;&amp; Date.now() &gt;= n.readyAt &amp;&amp; state.network !== &#x27;offline&#x27;) {
+        n.status = &#x27;ready&#x27;; n.preparing = false; changed = true;
+        if (state.active?.id === n.id) {
+          state.active = n;
+          if (state.view === &#x27;processing&#x27;) state.view = &#x27;result&#x27;;
+        }
+        root.querySelector(&#x27;.bf-announcement&#x27;).textContent = &#x27;Your note is ready and available offline.&#x27;;
+      }
+    });
+    if (changed) { render(); persist(&#x27;task-progress&#x27;); }
+  }
+  root.addEventListener(&#x27;change&#x27;, event =&gt; {
+    if (event.target.matches(&#x27;[data-network]&#x27;)) setNetwork(event.target.value);
+  });
+  setInterval(() =&gt; advanceTasks(), 800);
+
   root.addEventListener(&#x27;click&#x27;, event =&gt; {
     const target = event.target.closest(&#x27;button[data-action]&#x27;);
     if (!target || target.disabled) return;
@@ -2284,6 +2352,19 @@ html&gt;body{padding:0}&lt;/style&gt;
     }
     else if (action === &#x27;select-page&#x27; || action === &#x27;source-page&#x27;) { state.selectedPage = Number(target.dataset.page); render(); }
     else if (action === &#x27;remove-page&#x27;) { state.scanPages = Math.max(0, state.scanPages - 1); state.selectedPage = Math.max(0, state.scanPages - 1); render(); }
+    else if (action === &#x27;pending-source&#x27;) { state.pendingSource = !state.pendingSource; render(); }
+    else if (action === &#x27;simulate-failure&#x27;) {
+      const n = state.notes.find(n =&gt; [&#x27;uploading&#x27;, &#x27;processing&#x27;].includes(n.status));
+      if (n) { n.failedStage = n.status; n.status = &#x27;failed&#x27;; render(); }
+    }
+    else if (action === &#x27;retry&#x27;) {
+      const n = state.active;
+      if (n?.status === &#x27;failed&#x27; &amp;&amp; state.network !== &#x27;offline&#x27;) {
+        n.status = n.failedStage === &#x27;processing&#x27; ? &#x27;processing&#x27; : &#x27;uploading&#x27;;
+        if (n.status === &#x27;processing&#x27;) n.readyAt = Date.now() + 4500;
+        render();
+      }
+    }
     else if (action === &#x27;done-scan&#x27;) createNote(&#x27;scan&#x27;);
     else if (action === &#x27;record&#x27;) { state.recording = true; state.paused = false; render(); }
     else if (action === &#x27;pause&#x27;) { state.paused = !state.paused; render(); }
@@ -2292,7 +2373,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     else if (action === &#x27;filter-scan&#x27; || action === &#x27;filter-audio&#x27;) { state.noteCategory = action.slice(7); render(); }
     else if (action === &#x27;open-note&#x27;) {
       state.active = allNotes().find(n =&gt; n.id === target.dataset.note);
-      if (state.active) { state.resultTab = &#x27;summary&#x27;; state.selectedPage = 0; navigate(state.active.preparing ? &#x27;processing&#x27; : &#x27;result&#x27;); }
+      if (state.active) { state.resultTab = &#x27;summary&#x27;; state.selectedPage = 0; state.pendingSource = false; navigate(state.active.preparing ? &#x27;processing&#x27; : &#x27;result&#x27;); }
     }
     else if (action === &#x27;library&#x27; || action === &#x27;bible&#x27;) navigate(action);
     else if (action === &#x27;old&#x27; || action === &#x27;new&#x27;) { state.testament = action; render(); }
@@ -2321,6 +2402,8 @@ html&gt;body{padding:0}&lt;/style&gt;
       const current = state.notes.find(n =&gt; n.id === state.active?.id);
       if (current) state.active = current;
     }
+    if ([&#x27;online&#x27;, &#x27;slow&#x27;, &#x27;offline&#x27;].includes(value.network)) state.network = value.network;
+    if (Number.isInteger(value.scanPages)) state.scanPages = value.scanPages;
     render();
   });
 })();
