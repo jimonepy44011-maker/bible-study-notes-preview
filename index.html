@@ -2037,6 +2037,7 @@ html&gt;body{padding:0}&lt;/style&gt;
 #bible-first-visit .bf-action&gt;svg{color:var(--bf-accent);width:23px;height:23px;margin-bottom:5px}
 #bible-first-visit .bf-action strong{font-weight:600;font-size:14px}
 #bible-first-visit .bf-action span{font-size:11px;color:var(--bf-muted)}
+#bible-first-visit .bf-action span:empty{display:none}
 #bible-first-visit .bf-section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px}
 #bible-first-visit .bf-link{background:none;border:0;color:var(--bf-accent)!important;padding:6px 0;font-size:12px!important;display:inline-flex;align-items:center;gap:5px;min-height:35px}
 #bible-first-visit .bf-note{width:100%;padding:14px 0;display:flex;align-items:center;gap:12px;background:none;border:0;border-bottom:1px solid var(--bf-line);text-align:left}
@@ -2221,7 +2222,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   }
   function sizeLabel(n) { return n.type === &#x27;scan&#x27; ? n.pages + (n.pages === 1 ? &#x27; page&#x27; : &#x27; pages&#x27;) : n.duration; }
   function trialAvailable(type) { return !state.trialsUsed[type] &amp;&amp; !state.notes.some(n =&gt; n.type === type &amp;&amp; n.entitlement === &#x27;trial&#x27; &amp;&amp; n.status !== &#x27;ready&#x27;); }
-  function offerLabel(type) { return trialAvailable(type) ? (type === &#x27;scan&#x27; ? &#x27;1 free scan&#x27; : &#x27;1 free transcription&#x27;) : !state.trialsUsed[type] ? &#x27;Free trial in progress&#x27; : &#x27;Text unlocks with an ad&#x27;; }
+  function offerLabel(type) { return trialAvailable(type) ? (type === &#x27;scan&#x27; ? &#x27;1 free scan&#x27; : &#x27;1 free transcription&#x27;) : !state.trialsUsed[type] ? &#x27;Free trial in progress&#x27; : &#x27;&#x27;; }
   function link(action, text, name) {
     return &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-link&quot; data-action=&quot;&#x27; + action + &#x27;&quot;&gt;&#x27; + text + (name ? icon(name) : &#x27;&#x27;) + &#x27;&lt;/button&gt;&#x27;;
   }
