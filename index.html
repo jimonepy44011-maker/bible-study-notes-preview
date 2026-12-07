@@ -2118,8 +2118,6 @@ html&gt;body{padding:0}&lt;/style&gt;
 #bible-first-visit .bf-demo select,#bible-first-visit .bf-demo button{font:inherit;padding:8px 10px;min-height:36px;border-radius:9px;border:1px solid light-dark(#dde1d5,#33362f);background:light-dark(#eff1e9,#1d1f1c);color:inherit}
 #bible-first-visit .bf-demo button:disabled{opacity:.45}
 #bible-first-visit .bf-demo small{width:100%;font-size:11px;color:light-dark(#626a5b,#a9ae9f)}
-#bible-first-visit .bf-network{display:flex;align-items:flex-start;gap:9px;padding:10px 12px;margin-bottom:17px;background:var(--bf-soft);border-radius:11px;color:var(--bf-text);font-size:12px;line-height:1.5}
-#bible-first-visit .bf-network svg{width:16px;height:16px;margin-top:2px;color:var(--bf-accent)}
 #bible-first-visit .bf-progress{height:4px;background:var(--bf-line);border-radius:4px;overflow:hidden;width:100%;margin-top:9px}
 #bible-first-visit .bf-progress span{height:100%;display:block;background:var(--bf-accent)}
 #bible-first-visit .bf-task-status{padding:22px 16px;background:var(--bf-surface);border-radius:16px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;margin:22px 0 16px}
@@ -2235,11 +2233,6 @@ html&gt;body{padding:0}&lt;/style&gt;
   function progressBar(n) {
     return &#x27;&lt;div class=&quot;bf-progress&quot; role=&quot;progressbar&quot; aria-label=&quot;Upload progress&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot; aria-valuenow=&quot;&#x27; + Math.floor(n.progress || 0) + &#x27;&quot;&gt;&lt;span style=&quot;width:&#x27; + (n.progress || 0) + &#x27;%&quot;&gt;&lt;/span&gt;&lt;/div&gt;&#x27;;
   }
-  function networkNotice() {
-    if (state.network === &#x27;online&#x27;) return &#x27;&#x27;;
-    const offline = state.network === &#x27;offline&#x27;;
-    return &#x27;&lt;div class=&quot;bf-network&quot; role=&quot;status&quot;&gt;&#x27; + icon(offline ? &#x27;wifi-off&#x27; : &#x27;signal-low&#x27;) + &#x27;&lt;span&gt;&#x27; + (offline ? &quot;You&#x27;re offline. Scans and recordings stay on this device.&quot; : &#x27;Slow connection. Uploads will continue in the background.&#x27;) + &#x27;&lt;/span&gt;&lt;/div&gt;&#x27;;
-  }
   function preparing() {
     const n = state.active;
     if (!n) return home();
@@ -2271,7 +2264,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   }
   function render() {
     const views = { home, scan: capture, audio, result, processing: preparing, bible, chapters, reading, library: () =&gt; back() + &#x27;&lt;h1&gt;Your notes&lt;/h1&gt;&#x27; + categorySwitch() + noteRows() };
-    screen.innerHTML = networkNotice() + (views[state.view] || home)();
+    screen.innerHTML = (views[state.view] || home)();
     const control = root.querySelector(&#x27;[data-network]&#x27;);
     if (control) control.value = state.network;
     const fail = root.querySelector(&#x27;[data-action=simulate-failure]&#x27;);
