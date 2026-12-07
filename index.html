@@ -2144,6 +2144,17 @@ html&gt;body{padding:0}&lt;/style&gt;
 #bible-first-visit .bf-modal p{font-size:13px;color:var(--bf-muted)}
 #bible-first-visit .bf-modal small,#bible-first-visit .bf-modal-kicker{font-size:11px;color:var(--bf-muted)}
 #bible-first-visit .bf-modal button{margin:0}
+#bible-first-visit .bf-actions{gap:10px;margin:12px 0 23px}
+#bible-first-visit .bf-action{display:flex;flex-direction:row;align-items:center;gap:10px;min-height:76px;padding:14px 12px;border-radius:14px}
+#bible-first-visit .bf-entry-icon{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:32px;height:36px;border-radius:9px;background:var(--bf-soft);color:var(--bf-accent)}
+#bible-first-visit .bf-entry-icon svg{width:20px;height:20px}
+#bible-first-visit .bf-entry-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:4px}
+#bible-first-visit .bf-entry-copy strong{font-size:13px;line-height:1.35}
+#bible-first-visit .bf-entry-copy small{font-size:11px;line-height:1.4;color:var(--bf-muted)}
+#bible-first-visit .bf-entry-copy small:empty{display:none}
+#bible-first-visit .bf-action .bf-entry-icon{color:var(--bf-accent)}
+#bible-first-visit .bf-entry-chevron{display:none}
+@media(max-width:360px){#bible-first-visit .bf-action{gap:7px;padding:12px 8px}#bible-first-visit .bf-entry-icon{width:27px;height:32px}#bible-first-visit .bf-entry-copy strong{font-size:12px}}
 &lt;/style&gt;
 &lt;script&gt;
 (() =&gt; {
@@ -2257,8 +2268,15 @@ html&gt;body{padding:0}&lt;/style&gt;
   function readingCard() {
     return &#x27;&lt;section class=&quot;bf-reading-card&quot; aria-label=&quot;Read the Bible&quot;&gt;&#x27; + (state.hasReadingHistory ? &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-continue-row&quot; data-action=&quot;continue&quot;&gt;&lt;span&gt;&lt;span class=&quot;bf-eyebrow&quot;&gt;CONTINUE READING&lt;/span&gt;&lt;strong&gt;&#x27; + esc(state.book) + &#x27; &#x27; + state.chapter + &#x27;&lt;/strong&gt;&lt;/span&gt;&lt;span class=&quot;bf-continue-arrow&quot;&gt;&#x27; + icon(&#x27;arrow-right&#x27;) + &#x27;&lt;/span&gt;&lt;/button&gt;&#x27; : &#x27;&#x27;) + &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-directory-row&quot; data-action=&quot;bible&quot;&gt;&#x27; + icon(&#x27;book-open&#x27;) + &#x27;&lt;span&gt;&lt;strong&gt;Books &amp; chapters&lt;/strong&gt;&lt;small&gt;Choose a book, then a chapter&lt;/small&gt;&lt;/span&gt;&#x27; + icon(&#x27;chevron-right&#x27;) + &#x27;&lt;/button&gt;&lt;/section&gt;&#x27;;
   }
+  function entryAction(type) {
+    const scan = type === &#x27;scan&#x27;;
+    const title = scan ? &#x27;Scan pages&#x27; : state.recording ? &#x27;Recording…&#x27; : &#x27;Audio notes&#x27;;
+    const progress = scan &amp;&amp; state.scanPages ? &#x27;Continue · &#x27; + state.scanPages + &#x27; pages&#x27; : !scan &amp;&amp; state.recording ? &#x27;Return to recording&#x27; : &#x27;&#x27;;
+    const label = progress || offerLabel(type) || (false ? (scan ? &#x27;Pages to text&#x27; : &#x27;Record or import&#x27;) : &#x27;&#x27;);
+    return &#x27;&lt;button type=&quot;button&quot; class=&quot;bf-action&quot; data-action=&quot;&#x27; + (scan ? &#x27;scan&#x27; : &#x27;audio&#x27;) + &#x27;&quot;&gt;&lt;span class=&quot;bf-entry-icon&quot;&gt;&#x27; + icon(scan ? &#x27;scan-text&#x27; : &#x27;mic&#x27;) + &#x27;&lt;/span&gt;&lt;span class=&quot;bf-entry-copy&quot;&gt;&lt;strong&gt;&#x27; + title + &#x27;&lt;/strong&gt;&lt;small&gt;&#x27; + esc(label) + &#x27;&lt;/small&gt;&lt;/span&gt;&lt;span class=&quot;bf-entry-chevron&quot;&gt;&#x27; + icon(&#x27;chevron-right&#x27;) + &#x27;&lt;/span&gt;&lt;/button&gt;&#x27;;
+  }
   function home() {
-    return &#x27;&lt;header class=&quot;bf-header&quot;&gt;&lt;h1&gt;Bible&lt;/h1&gt;&lt;/header&gt;&#x27; + readingCard() + &#x27;&lt;section&gt;&lt;h2&gt;Create a note&lt;/h2&gt;&lt;div class=&quot;bf-actions&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;bf-action&quot; data-action=&quot;scan&quot;&gt;&#x27; + icon(&#x27;scan-text&#x27;) + &#x27;&lt;strong&gt;Scan pages&lt;/strong&gt;&lt;span&gt;&#x27; + (state.scanPages ? &#x27;Continue · &#x27; + state.scanPages + &#x27; pages&#x27; : offerLabel(&#x27;scan&#x27;)) + &#x27;&lt;/span&gt;&lt;/button&gt;&lt;button type=&quot;button&quot; class=&quot;bf-action&quot; data-action=&quot;audio&quot;&gt;&#x27; + icon(&#x27;mic&#x27;) + &#x27;&lt;strong&gt;&#x27; + (state.recording ? &#x27;Recording…&#x27; : &#x27;Audio notes&#x27;) + &#x27;&lt;/strong&gt;&lt;span&gt;&#x27; + (state.recording ? &#x27;Return to recording&#x27; : offerLabel(&#x27;audio&#x27;)) + &#x27;&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;&lt;/section&gt;&lt;section&gt;&lt;div class=&quot;bf-section-head&quot;&gt;&lt;h2&gt;Your notes&lt;/h2&gt;&#x27; + (categoryNotes().length ? link(&#x27;library&#x27;, &#x27;View all&#x27;, &#x27;arrow-up-right&#x27;) : &#x27;&#x27;) + &#x27;&lt;/div&gt;&#x27; + categorySwitch() + noteRows(3) + &#x27;&lt;/section&gt;&#x27;;
+    return &#x27;&lt;header class=&quot;bf-header&quot;&gt;&lt;h1&gt;Bible&lt;/h1&gt;&lt;/header&gt;&#x27; + readingCard() + &#x27;&lt;section&gt;&lt;h2&gt;Create a note&lt;/h2&gt;&lt;div class=&quot;bf-actions&quot;&gt;&#x27; + entryAction(&#x27;scan&#x27;) + entryAction(&#x27;audio&#x27;) + &#x27;&lt;/div&gt;&lt;/section&gt;&lt;section&gt;&lt;div class=&quot;bf-section-head&quot;&gt;&lt;h2&gt;Your notes&lt;/h2&gt;&#x27; + (categoryNotes().length ? link(&#x27;library&#x27;, &#x27;View all&#x27;, &#x27;arrow-up-right&#x27;) : &#x27;&#x27;) + &#x27;&lt;/div&gt;&#x27; + categorySwitch() + noteRows(3) + &#x27;&lt;/section&gt;&#x27;;
   }
   function thumbs(n, action) {
     if (!n) return &#x27;&#x27;;
